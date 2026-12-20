@@ -1,0 +1,7 @@
+# local ignores - clementfour7
+*.tar.gz
+.env
+.pytest_cache/
+.DS_Store
+*.swp
+.env.*.local
